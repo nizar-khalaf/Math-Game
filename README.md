@@ -1,22 +1,21 @@
 # Project Math Game
 
-Ein kleines C++ Konsolen-Spiel zum Üben einfacher Mathematikaufgaben. Dieses Lernprojekt zeigt grundlegende Spiel- und Eingabelogik in C++ und ist als Beispiel für Übungen und Erweiterungen gedacht.
+A small C++ console game to practice simple arithmetic. This learning project demonstrates basic game flow and input handling in C++. It can serve as an example for exercises and further extensions.
 
-## Funktionen
+## Features
 
-- Zufällige Rechenaufgaben (Addition, Subtraktion, Multiplikation, Division)
-- Punktewertung und einfache Fehlerbehandlung
-- Konfigurierbare Schwierigkeit (je nach Implementierung)
+- Random math problems: addition, subtraction, multiplication, and division
+- Scoring system and basic error handling
+- Difficulty settings can be adjusted (depending on implementation)
 
-## Build & Ausführung
+## Build & Run
 
-1. Öffne `Project_Math_Game.slnx` in Visual Studio.
-2. Wähle `Build` → `Build Solution`.
-3. Starte das Programm mit `Ctrl + F5`.
+1. Open the solution file `Project_Math_Game.slnx` in Visual Studio.
+2. Select `Build` → `Build Solution` to compile the project.
+3. Run the program with `Ctrl + F5`.
 
-Folge den Anweisungen in der Konsole, um Aufgaben zu lösen und deinen Punktestand zu sehen.
+Follow the console instructions to solve problems and watch your score.
 
-## 👨‍💻 Author
+## Author
 
 Created by Nizar Khalaf as part of my C++ programming practice.
-
